@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-14",
-  "newItems": 85,
+  "date": "2026-12-15",
+  "newItems": 107,
   "totalItems": 500,
   "bySource": {
-    "devto-ai": 65,
+    "devto-ai": 67,
     "devto-openai": 104,
-    "devto-selfhosted": 150,
+    "devto-selfhosted": 147,
     "devto-llm": 106,
     "devto-chatbot": 43,
     "devto": 11,
-    "zapier-blog": 9,
+    "zapier-blog": 10,
     "google-news-openclaw": 8,
     "hackernoon-ai": 1,
     "lobsters": 2,
@@ -20,16 +20,16 @@
     "news": 11
   },
   "topTopics": {
-    "rag": 409,
-    "integration": 377,
-    "ai-scaling": 366,
-    "agents": 350,
-    "ai-cost": 340,
-    "llm-providers": 290,
-    "ai-memory": 286,
-    "ai-trends": 284,
-    "tutorials": 282,
-    "ai-developer": 262
+    "rag": 410,
+    "integration": 376,
+    "ai-scaling": 371,
+    "agents": 347,
+    "ai-cost": 338,
+    "llm-providers": 291,
+    "ai-memory": 285,
+    "tutorials": 284,
+    "ai-trends": 280,
+    "ai-developer": 264
   },
   "brandMentions": 14,
   "filters": {
